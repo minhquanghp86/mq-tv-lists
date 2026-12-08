@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T06:59:53+07:00",
+  "updatedAt": "2026-12-08T13:01:36+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
-  "channels": 853,
-  "sha256": "fc62c5e33701f97d85db5a150fe5a3a310632bfccc566d918497079aa52fe36f",
+  "channels": 854,
+  "sha256": "3ffd0c3617b5d78ada75e378fdf73afb1ef9eb4d595fddc9842c5d1826f8bf8c",
   "groups": [
     {
       "name": "VTV",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Địa Phương",
-      "count": 128
+      "count": 127
     },
     {
       "name": "Quốc Phòng",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Khác",
-      "count": 293
+      "count": 295
     }
   ],
   "missingGroups": [
@@ -80,14 +80,14 @@
       "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
       "priority": 4,
       "ok": true,
-      "channels": 115
+      "channels": 120
     },
     {
       "name": "iptv-org-vn",
       "url": "https://iptv-org.github.io/iptv/countries/vn.m3u",
       "priority": 5,
       "ok": true,
-      "channels": 107
+      "channels": 112
     }
   ],
   "playlist": "https://raw.githubusercontent.com/minhquanghp86/mq-tv-lists/main/vn.m3u"
