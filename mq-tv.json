@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:00:33+07:00",
+  "updatedAt": "2026-12-21T04:17:46+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
   "channels": 854,
@@ -87,7 +87,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/vn.m3u",
       "priority": 5,
       "ok": true,
-      "channels": 112
+      "channels": 111
     }
   ],
   "playlist": "https://raw.githubusercontent.com/minhquanghp86/mq-tv-lists/main/vn.m3u"
