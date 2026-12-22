@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T04:17:46+07:00",
+  "updatedAt": "2026-12-22T07:13:52+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
-  "channels": 854,
-  "sha256": "3ffd0c3617b5d78ada75e378fdf73afb1ef9eb4d595fddc9842c5d1826f8bf8c",
+  "channels": 855,
+  "sha256": "64a83d74d50c85f82b0e1c6d111b9cc1316a0fb44847ff1246aa30e6dcf81b14",
   "groups": [
     {
       "name": "VTV",
@@ -23,7 +23,7 @@
     },
     {
       "name": "HTV",
-      "count": 36
+      "count": 35
     },
     {
       "name": "In The Box",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Khác",
-      "count": 295
+      "count": 297
     }
   ],
   "missingGroups": [
@@ -80,14 +80,14 @@
       "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
       "priority": 4,
       "ok": true,
-      "channels": 120
+      "channels": 123
     },
     {
       "name": "iptv-org-vn",
       "url": "https://iptv-org.github.io/iptv/countries/vn.m3u",
       "priority": 5,
       "ok": true,
-      "channels": 111
+      "channels": 114
     }
   ],
   "playlist": "https://raw.githubusercontent.com/minhquanghp86/mq-tv-lists/main/vn.m3u"
