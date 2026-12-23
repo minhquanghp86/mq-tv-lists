@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T05:51:20+07:00",
+  "updatedAt": "2026-12-24T05:42:09+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
-  "channels": 855,
-  "sha256": "e9a3d3638b47fe148e0ebc8d2ccd9177d20c94080579a3c750d4da5fe16d2a9b",
+  "channels": 854,
+  "sha256": "cc64308754d03e185ee0894ab50ea401afa5bd83312f3e920f26f65f9024af8e",
   "groups": [
     {
       "name": "VTV",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Khác",
-      "count": 297
+      "count": 296
     }
   ],
   "missingGroups": [
@@ -80,7 +80,7 @@
       "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
       "priority": 4,
       "ok": true,
-      "channels": 123
+      "channels": 122
     },
     {
       "name": "iptv-org-vn",
