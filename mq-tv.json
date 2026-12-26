@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T05:37:37+07:00",
+  "updatedAt": "2026-12-27T04:33:18+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
-  "channels": 854,
-  "sha256": "cc64308754d03e185ee0894ab50ea401afa5bd83312f3e920f26f65f9024af8e",
+  "channels": 858,
+  "sha256": "604faf792a3427f78a094d1e688d3c4e9fa24f20fc2772149c19fd5e1feae480",
   "groups": [
     {
       "name": "VTV",
@@ -19,7 +19,7 @@
     },
     {
       "name": "VTVcab",
-      "count": 10
+      "count": 12
     },
     {
       "name": "HTV",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Địa Phương",
-      "count": 127
+      "count": 129
     },
     {
       "name": "Quốc Phòng",
