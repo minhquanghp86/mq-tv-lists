@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T04:58:56+07:00",
+  "updatedAt": "2026-12-29T08:36:56+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
   "channels": 873,
-  "sha256": "f609e6283cbef6cbc9fd17502483d4b19d8b999e03af153043e8969364f08691",
+  "sha256": "00174e97e1ef94d042dc1e9293b4d40f3efd27237281389d5598f86b4ae49304",
   "groups": [
     {
       "name": "VTV",
