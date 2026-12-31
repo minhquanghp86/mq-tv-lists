@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T06:25:41+07:00",
+  "updatedAt": "2027-01-01T06:17:35+07:00",
   "healthChecked": false,
   "epg": "https://epg.io.vn/epg.xml",
-  "channels": 878,
-  "sha256": "98c84f740b5ee6c3dcf0a7d25ff6d5258e95f2a84236c41ec69ede86ecbec3a1",
+  "channels": 866,
+  "sha256": "3eeae3386601f7adfd4256fbbfc6113bcea35faf7b34285950fafed78321d931",
   "groups": [
     {
       "name": "VTV",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Quốc Tế",
-      "count": 63
+      "count": 62
     },
     {
       "name": "VTVcab",
@@ -23,7 +23,7 @@
     },
     {
       "name": "HTV",
-      "count": 50
+      "count": 43
     },
     {
       "name": "In The Box",
@@ -31,11 +31,11 @@
     },
     {
       "name": "Thể Thao",
-      "count": 183
+      "count": 182
     },
     {
       "name": "Địa Phương",
-      "count": 137
+      "count": 136
     },
     {
       "name": "Quốc Phòng",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Khác",
-      "count": 280
+      "count": 278
     }
   ],
   "missingGroups": [
@@ -51,7 +51,7 @@
   ],
   "unverified": 0,
   "dropped": {
-    "duplicate": 18
+    "duplicate": 7
   },
   "sources": [
     {
@@ -59,7 +59,7 @@
       "url": "https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u",
       "priority": 2,
       "ok": true,
-      "channels": 76
+      "channels": 75
     },
     {
       "name": "vmttv",
@@ -80,14 +80,14 @@
       "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
       "priority": 4,
       "ok": true,
-      "channels": 100
+      "channels": 81
     },
     {
       "name": "iptv-org-vn",
       "url": "https://iptv-org.github.io/iptv/countries/vn.m3u",
       "priority": 5,
       "ok": true,
-      "channels": 92
+      "channels": 73
     }
   ],
   "playlist": "https://raw.githubusercontent.com/minhquanghp86/mq-tv-lists/main/vn.m3u"
